@@ -213,7 +213,7 @@ I’m a **Senior Software Engineer & Solutions Architect** with a passion for ba
 - **[[LinkedIn Pulse] Comparing the popular Web Application Servers in the market](https://www.linkedin.com/pulse/comparing-popular-web-application-servers-market-wallace-espindola-ctf0e)** - A technical comparison between the main web and application servers available for Java applications, such as Tomcat, Jetty, Netty, Undertow, Nginx and Wildfly.
 - **[[LinkedIn Pulse] Welcome to cyborgs era: a reading of technology with us 24/7](https://bit.ly/welcome-age-cyborgs)** - Article about the integration of technology in our daily lives. It explores the various innovations that are blurring the line between humans and machines.
 - **[[Freelance Business Month Europe] Freelance IT Market in Belgium](https://bit.ly/it-freelance-market-in-belgium)** - Talking about Belgium IT market movement and numbers. Where the opportunities are. How to start. Advantages and disadvantages. Business areas to target.
-- More available on [my LinkedIn](https://www.linkedin.com/in/wallaceespindola), [Dev.to](https://dev.to/wallaceespindola), [DZone](https://dzone.com/users/1254611/wallacese.html), [Substack](https://wallaceespindola.substack.com), [Medium](https://medium.com/@wallaceespindola), [Hashnode](https://wallaceespindola.hashnode.dev), [HackerNoon](https://hackernoon.com/u/wallace-espindola) and [Speaker Deck](https://speakerdeck.com/wallacese).
+- More available on [my LinkedIn](https://www.linkedin.com/in/wallaceespindola), [Dev.to](https://dev.to/wallaceespindola), [DZone](https://dzone.com/users/1254611/wallacese.html), [Substack](https://wallaceespindola.substack.com), [Medium](https://medium.com/@wallaceespindola), [Hashnode](https://wallaceespindola.hashnode.dev), [HackerNoon](https://hackernoon.com/u/wallace-espindola), [Speaker Deck](https://speakerdeck.com/wallacese) and [Sessionize](https://sessionize.com/wallace-espindola/).
 
 ---
 
@@ -226,11 +226,14 @@ I’m a **Senior Software Engineer & Solutions Architect** with a passion for ba
 - My Substack Blog: [Code & Coffee by Wallace Espindola](https://wallaceespindola.substack.com)
 - Medium Blog: [medium.com/@wallaceespindola](https://medium.com/@wallaceespindola)
 - Dev Community: [dev.to/wallaceespindola](https://dev.to/wallaceespindola)
+- Hashnode Blog: [wallaceespindola.hashnode.dev](https://wallaceespindola.hashnode.dev)
+- HackerNoon Stories: [hackernoon.com/u/wallace-espindola](https://hackernoon.com/u/wallace-espindola)
 - DZone Articles: [dzone.com/users/1254611/wallacese](https://dzone.com/users/1254611/wallacese.html)
 - LinkedIn Articles: [linkedin.com/in/wallaceespindola/articles](https://linkedin.com/in/wallaceespindola/recent-activity/articles/)
 - Presentation Slides: [speakerdeck.com/wallacese](https://speakerdeck.com/wallacese)
 - Speaker Profile: [sessionize.com/wallace-espindola](https://sessionize.com/wallace-espindola/)
 - Gravatar: [gravatar.com/wallacese](https://gravatar.com/wallacese)
+- Link Pages: [linktr.ee/wallace.espindola](https://linktr.ee/wallace.espindola) and [solo.to/wallace.espindola](https://solo.to/wallace.espindola)
 
 ---
 
