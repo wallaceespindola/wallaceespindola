@@ -105,6 +105,7 @@ I’m a **Senior Software Engineer & Solutions Architect** with a passion for ba
 
 ## 🔭 Latest Projects
 
+- **[Markdown as the New Programming Language](https://github.com/wallaceespindola/markdown-the-new-programing-language)** - Example specs, PRDs, agent files and blank templates for **spec-driven development** with AI coding agents.
 - **[Sharing Copilot Capacity with Spec-Driven Development](https://github.com/wallaceespindola/share-tokens-using-spec-driven-dev)** - A team process, with example specs, prompt files and diagrams, for routing work to teammates who still have **GitHub Copilot** credits through version-controlled `TASK.md` specs instead of shared accounts.
 - **[Distributed Batch Orchestrator](https://github.com/wallaceespindola/distributed-batch-orchestrator)** - Distributed batch processing with **Java 21, Spring Boot 3.4 and Spring Batch**: six identical instances process banking reports together, with dynamic **Master election** per run and a live HTML/JS frontend visualizing the whole cluster.
 - **[Report Composer POC - Spring Batch + Kafka + K8s](https://github.com/wallaceespindola/report-composer-poc)** - Distributed report composer generating reports using **Spring Batch Remote Partitioning** over **Apache Kafka** on **Kubernetes** with autoscaling.
