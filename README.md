@@ -243,6 +243,7 @@ I’m a **Senior Software Engineer & Solutions Architect** with a passion for ba
 - Dev Community: [dev.to/wallaceespindola](https://dev.to/wallaceespindola)
 - Hashnode Blog: [wallaceespindola.hashnode.dev](https://wallaceespindola.hashnode.dev)
 - HackerNoon Stories: [hackernoon.com/u/wallace-espindola](https://hackernoon.com/u/wallace-espindola)
+- AI Lounge Articles: [ai.lounge.ai/@wallaceespindola](https://ai.lounge.ai/@wallaceespindola)
 - DZone Articles: [dzone.com/users/1254611/wallacese](https://dzone.com/users/1254611/wallacese.html)
 - LinkedIn Articles: [linkedin.com/in/wallaceespindola/articles](https://linkedin.com/in/wallaceespindola/recent-activity/articles/)
 - Presentation Slides: [speakerdeck.com/wallacese](https://speakerdeck.com/wallacese)
